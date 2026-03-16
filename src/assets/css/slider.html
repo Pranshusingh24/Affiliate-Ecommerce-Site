@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Testimonial Slider</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+<style>
+
+/* SECTION */
+
+.testimonials-section{
+padding:70px 20px;
+background:
+radial-gradient(at 0% 0%, rgba(224,242,254,.5) 0, transparent 50%),
+radial-gradient(at 100% 0%, rgba(238,242,255,.5) 0, transparent 50%),
+radial-gradient(at 100% 100%, rgba(250,232,255,.3) 0, transparent 50%),
+radial-gradient(at 0% 100%, rgba(240,253,244,.3) 0, transparent 50%),
+#f8fafc;
+font-family:Inter, sans-serif;
+}
+
+.testimonials-header{
+text-align:center;
+max-width:700px;
+margin:auto;
+margin-bottom:10px;
+}
+
+.testimonials-header h2{
+font-size:48px;
+font-weight:800;
+margin-bottom:10px;
+}
+
+.testimonials-header h2 span{
+color:#2563eb;
+}
+
+.testimonials-header p {
+    max-width: 600px;
+    margin: auto;
+    color: #64748b;
+}
+
+/* SWIPER */
+
+.testimonial-swiper{
+max-width:1200px;
+margin:auto;
+padding:28px;
+}
+
+/* CARD */
+
+.testimonial-card{
+background:#fff;
+border-radius:14px;
+padding:26px;
+height:100%;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+border:1px solid #e2e8f0;
+border-radius:28px;
+box-shadow:0 10px 30px rgba(0,0,0,.05);
+transition:0.3s;
+}
+
+.testimonial-card:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.stars{
+color:#fbbf24;
+font-size:18px;
+margin-bottom:12px;
+}
+
+.testimonial-content{
+color:#334155;
+line-height:1.6;
+font-size:15px;
+margin-bottom:18px;
+}
+
+/* AUTHOR */
+
+.author-info{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.avatar{
+width:42px;
+height:42px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#fff;
+font-weight:600;
+font-size:16px;
+}
+
+.author-info strong{
+font-size:15px;
+}
+
+.author-info p{
+font-size:13px;
+color:#64748b;
+margin:2px 0 0;
+}
+
+/* NAV */
+
+.swiper-button-next,
+.swiper-button-prev{
+color:#2563eb;
+}
+.swiper-button-next, .swiper-button-prev {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 9px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+/* .swiper-button-prev{left:-5px;}
+.swiper-button-next{right:-5px;} */
+
+.nav-btn:hover{
+    background:rgba(0,0,0,0.8);
+}
+.swiper-button-next:after,
+.swiper-button-prev:after{
+font-size:12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:1024px){
+
+.testimonials-header h2{
+font-size:30px;
+}
+
+}
+
+@media (max-width:768px){
+
+.testimonials-section{
+padding:0px;
+}
+.avatar{display: none;}
+.testimonial-swiper{
+padding:15px;
+}
+.swiper-button-next, .swiper-button-prev {
+    padding: 9px;
+    width: 10px;
+    height: 10px;
+}
+.testimonials-header h2{
+font-size:26px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<section class="testimonials-section">
+
+<div class="testimonials-header">
+
+<h2>Trusted by <span>clinicians</span></h2>
+
+<p>
+Hear from healthcare professionals who have transformed their documentation workflow with Calarity.
+</p>
+
+</div>
+
+
+<div class="swiper testimonial-swiper">
+
+<div class="swiper-wrapper">
+
+<!-- 1 -->
+<div class="swiper-slide">
+<div class="testimonial-card">
+
+<div class="stars">★★★★★</div>
+
+<p class="testimonial-content">
+I was skeptical about accuracy - that was my biggest concern. But the notes capture clinical nuance I'd sometimes shortcut when I was tired and rushing.
+</p>
+
+<div class="author-info">
+<div class="avatar" style="background:#0ea5e9">E</div>
+<div>
+<strong>Emily R.</strong>
+<p>Pediatric Occupational Therapist – North Carolina</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- 2 -->
+<div class="swiper-slide">
+<div class="testimonial-card">
+
+<div class="stars">★★★★★</div>
+
+<p class="testimonial-content">
+I started using Calarity in residency and honestly can't imagine training without it now. It helps me master documentation structure while I stay focused on the patient.
+</p>
+
+<div class="author-info">
+<div class="avatar" style="background:#818cf8">S</div>
+<div>
+<strong>Dr. Scott C</strong>
+<p>Resident Physician - Illinois</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- 3 -->
+<div class="swiper-slide">
+<div class="testimonial-card">
+
+<div class="stars">★★★★★</div>
+
+<p class="testimonial-content">
+As a one-person practice, I don't have a scribe or admin backup. This tool is the closest thing to having a team.
+</p>
+
+<div class="author-info">
+<div class="avatar" style="background:#10b981">M</div>
+<div>
+<strong>Mary S</strong>
+<p>Nurse Practitioner, Tennessee</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- 4 -->
+<div class="swiper-slide">
+<div class="testimonial-card">
+
+<div class="stars">★★★★★</div>
+
+<p class="testimonial-content">
+Calarity allows me to stay fully present with my patients during serious and difficult conversations.
+</p>
+
+<div class="author-info">
+<div class="avatar" style="background:#f97316">N</div>
+<div>
+<strong>Natalie M.</strong>
+<p>DNP, Maryland</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- 5 -->
+<div class="swiper-slide">
+<div class="testimonial-card">
+
+<div class="stars">★★★★★</div>
+
+<p class="testimonial-content">
+I work at three different nursing homes on two different EHRs and Calarity works everywhere.
+</p>
+
+<div class="author-info">
+<div class="avatar" style="background:#6366f1">J</div>
+<div>
+<strong>Jen B</strong>
+<p>Nurse Practitioner - Tennessee</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- 6 -->
+<div class="swiper-slide">
+<div class="testimonial-card">
+
+<div class="stars">★★★★★</div>
+
+<p class="testimonial-content">
+Providing care in skilled nursing facilities means I'm constantly on the move and often documenting in busy environments.
+</p>
+
+<div class="author-info">
+<div class="avatar" style="background:#6366f1">T</div>
+<div>
+<strong>Tiffany R</strong>
+<p>Nurse Practitioner, Tennessee</p>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+
+
+<div class="swiper-button-next"></div>
+<div class="swiper-button-prev"></div>
+
+</div>
+
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+
+new Swiper(".testimonial-swiper",{
+
+loop:true,
+spaceBetween:25,
+
+autoplay:{
+delay:3500,
+disableOnInteraction:false
+},
+
+navigation:{
+nextEl:".swiper-button-next",
+prevEl:".swiper-button-prev"
+},
+
+breakpoints:{
+
+0:{slidesPerView:1},
+
+640:{slidesPerView:2},
+
+1024:{slidesPerView:2}
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
